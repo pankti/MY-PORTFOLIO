@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manoja Nalini Mohanty — Portfolio</title>
+  <meta name="description" content="Portfolio of Manoja Nalini Mohanty — MCA student, Web & Android developer" />
+  <style>
+    :root {
+      --bg: #0f1724;
+      --card: #0b1220;
+      --muted: #94a3b8;
+      --accent: #4f46e5;
+      --glass: rgba(255, 255, 255, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg, #071025 0%, #081226 100%);
+      color: #e6eef8;
+      line-height: 1.5;
+    }
+    .container { max-width: 1000px; margin: 32px auto; padding: 24px; }
+    header { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .avatar {
+      width: 88px; height: 88px; border-radius: 14px;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 28px; color: white;
+    }
+    h1 { margin: 0; font-size: 24px; }
+    .subtitle { color: var(--muted); margin-top: 6px; }
+    .meta-row {
+      display: flex; gap: 12px; flex-wrap: wrap;
+      color: var(--muted); font-size: 14px;
+    }
+    a { color: #c7d2fe; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block; padding: 10px 14px; border-radius: 10px;
+      background: var(--accent); color: white; font-weight: 600; text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn:hover { background: #6366f1; }
+    .top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 18px; }
+    .card {
+      background: var(--card); padding: 18px; border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+    }
+    .left { flex: 1; min-width: 260px; }
+    .right { flex: 1.3; min-width: 320px; }
+    .section { margin-bottom: 16px; }
+    .pill {
+      display: inline-block; padding: 6px 10px; border-radius: 999px;
+      background: var(--glass); color: var(--muted); margin: 6px 6px 0 0; font-size: 13px;
+    }
+    .skills { display: flex; flex-wrap: wrap; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .project {
+      padding: 12px; border-radius: 10px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .project h4 { margin: 0 0 6px 0; }
+    footer {
+      color: var(--muted); text-align: center; margin-top: 26px; font-size: 14px;
+    }
+    @media (max-width:720px){.top{flex-direction:column}.avatar{width:72px;height:72px;font-size:22px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">MN</div>
+      <div>
+        <h1>Manoja Nalini Mohanty</h1>
+        <div class="subtitle">MCA Student • Web & Android Developer • Networking Enthusiast</div>
+        <div class="meta-row" style="margin-top:8px">
+          <div>📍 Kendrapara, Odisha</div>
+          <div>✉️ 
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=manojanalinimohanty@gmail.com" target="_blank">
+              manojanalinimohanty@gmail.com
+            </a>
+          </div>
+          <div>📞 <a href="tel:+918249232193">+91-8249232193</a></div>
+        </div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+  <a class="btn" href="#contact">Contact</a>
+  <a class="btn" href="projects.html" style="background:#0ea5a6">View Projects</a>
+   </div>
+
+      
+    </header>
+
+    <div class="top" style="margin-top:20px">
+      <div class="left card">
+        <div class="section">
+          <h3>About</h3>
+          <p style="margin:0;color:var(--muted)">
+            Master’s student in Computer Applications with strong foundations in Networking, Web Design, and Android Development.
+            Passionate about building secure, scalable, and user-focused software.
+          </p>
+        </div>
+
+        <div class="section">
+          <h3>Education</h3>
+          <div style="color:var(--muted);font-size:14px">
+            <strong>MCA</strong> — KIIT Deemed To Be University, Bhubaneswar (2024–2026)<br>
+            SGPA: 7.48 • CGPA: 7.29
+            <br><br>
+            <strong>BCA</strong> — ITER, SOA Deemed To Be University, Bhubaneswar (2021–2024)<br>
+            SGPA: 9.42 • CGPA: 7.70
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Skills</h3>
+          <div class="skills">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">React</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">Python</span>
+            <span class="pill">Java</span>
+            <span class="pill">Android (Java)</span>
+            <span class="pill">Networking</span>
+            <span class="pill">Linux Administration</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Certifications</h3>
+          <div style="color:var(--muted);font-size:14px">
+            • Red Hat System Administration I (RH124 - RHA) — July 2025<br>
+            • Palo Alto Networks — Cloud & Network Security — July 2025
+          </div>
+        </div>
+      </div>
+
+      <div class="right card">
+        <div class="section">
+          <h3>Featured Projects</h3>
+          <div class="projects">
+            <div class="project">
+              <h4>Quick Kannon — Legal Consultation Platform</h4>
+              <p style="color:var(--muted);font-size:13px;margin-bottom:8px">
+                Web platform connecting clients with lawyers with booking, chat/video, and payments.
+              </p>
+              <a href="projects.html#quick-kannon" style="color:#a5b4fc">→ View Details</a>
+            </div>
+
+            <div class="project">
+              <h4>Grievance Application for College Students</h4>
+              <p style="color:var(--muted);font-size:13px;margin-bottom:8px">
+                Mobile app for student grievances related to hostel, food, and classroom.
+              </p>
+              <a href="projects.html#grievance-app" style="color:#a5b4fc">→ View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" id="contact">
+          <h3>Contact & Links</h3>
+          <div style="color:var(--muted);font-size:14px;margin-bottom:8px">
+            Email: 
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=manojanalinimohanty@gmail.com" target="_blank">
+              manojanalinimohanty@gmail.com
+            </a><br>
+            Phone: <a href="tel:+918249232193">+91-8249232193</a>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="pill" href="https://drive.google.com/file/d/1JkI4REKoitnFP2k_9u7Qm8Jl7c6Pu9o_/view?usp=sharing" target="_blank">Download Resume (PDF)</a>
+            <a class="pill" href="https://github.com/pankti" target="_blank">GitHub</a>
+            <a class="pill" href="https://www.linkedin.com/in/manoja-nalini-mohanty-085a95284/" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Built  by Manoja Nalini Mohanty • © 2025 All rights reserved
+    </footer>
+  </div>
+</body>
+</html>

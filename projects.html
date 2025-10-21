@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Manoja Nalini Mohanty</title>
+  <meta name="description" content="Projects portfolio of Manoja Nalini Mohanty — Web, Android, and Networking developer" />
+  <meta name="keywords" content="Manoja Nalini Mohanty, Web Developer, Android Developer, Portfolio, Projects, MCA" />
+  <meta name="author" content="Manoja Nalini Mohanty" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg, #071025 0%, #081226 100%);
+      color: #e6eef8;
+      line-height: 1.5;
+    }
+    .container { max-width: 1000px; margin: 32px auto; padding: 24px; }
+    h1 { font-size: 26px; margin: 0 0 20px 0; text-align: center; }
+    a { color: #c7d2fe; text-decoration: none; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .project {
+      background: #111a2e;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(79, 70, 229, 0.3);
+    }
+
+    .project h3 { margin: 0 0 8px 0; color: #a5b4fc; }
+    .project p { color: #94a3b8; margin: 0 0 10px 0; font-size: 14px; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: #4f46e5;
+      color: white;
+      text-decoration: none;
+      transition: 0.2s;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn:hover { background: #6366f1; }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: #0ea5a6;
+      color: white;
+      text-decoration: none;
+      transition: 0.2s;
+      font-weight: 600;
+    }
+    .btn-back:hover { background: #14b8a6; }
+
+    footer {
+      color: #94a3b8;
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Highlighted Projects</h1>
+
+    <div class="projects">
+      <div class="project" id="quick-kannon">
+        <h3>Quick Kannon — Legal Consultation Platform</h3>
+        <p>A full-stack web platform connecting clients with lawyers, enabling booking, chat/video calls, and secure payments.</p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, React, Node.js, MySQL</p>
+        <a href="https://github.com/pankti/quick-kannon" class="btn" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project" id="grievance-app">
+        <h3>Grievance Application for College Students</h3>
+        <p>Mobile app that allows students to file and track grievances related to hostels, food, and classroom issues.</p>
+        <p><strong>Tech Stack:</strong> XML, Java, SQL</p>
+        <a href="https://github.com/pankti/grievance-app/branches" class="btn" target="_blank">View on GitHub</a>
+      </div>
+
+      <div class="project" id="portfolio-site">
+        <h3>Personal Portfolio Website</h3>
+        <p>Responsive portfolio site built to showcase academic background, technical skills, and projects in a clean modern layout.</p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+        <a href="index.html" class="btn" target="_blank">View Live</a>
+      </div>
+
+      
+    </div>
+
+    <div style="text-align:center">
+      <a href="index.html" class="btn-back">⬅ Back to Portfolio</a>
+    </div>
+
+    <footer>
+      Built by Manoja Nalini Mohanty • © 2025 All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
